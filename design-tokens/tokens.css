@@ -1,0 +1,337 @@
+/* Tự sinh từ tokens.json bằng build.mjs. Đừng sửa tay. */
+:root {
+  /* palette */
+  --ac-brand-100: #e8f6ef;
+  --ac-brand-200: #d1ede0;
+  --ac-brand-300: #a9dec5;
+  --ac-brand-400: #79cda5;
+  --ac-brand-500: #3dba82;
+  --ac-brand-600: #02a262;
+  --ac-brand-700: #028451;
+  --ac-brand-800: #016541;
+  --ac-brand-900: #01452d;
+  --ac-gold-100: #fbf7ea;
+  --ac-gold-200: #f5eacb;
+  --ac-gold-300: #ead69b;
+  --ac-gold-400: #d7b85e;
+  --ac-gold-500: #b79124;
+  --ac-gold-600: #94731f;
+  --ac-gold-700: #725719;
+  --ac-gold-800: #513d12;
+  --ac-gold-900: #30240b;
+  --ac-gold-400-a20: #d7b85e33;
+  --ac-red-100: #fff1f0;
+  --ac-red-200: #ffccc7;
+  --ac-red-300: #ffa39e;
+  --ac-red-400: #ff7875;
+  --ac-red-500: #ff4d4f;
+  --ac-red-600: #f5222d;
+  --ac-red-700: #cf1322;
+  --ac-red-800: #a8071a;
+  --ac-red-900: #820014;
+  --ac-red-1000: #5c0011;
+  --ac-volcano-100: #fff2e8;
+  --ac-volcano-200: #ffd8bf;
+  --ac-volcano-300: #ffbb96;
+  --ac-volcano-400: #ff9c6e;
+  --ac-volcano-500: #ff7a45;
+  --ac-volcano-600: #fa541c;
+  --ac-volcano-700: #d4380d;
+  --ac-volcano-800: #ad2102;
+  --ac-volcano-900: #871400;
+  --ac-volcano-1000: #610800;
+  --ac-orange-100: #fff7e6;
+  --ac-orange-200: #ffe7ba;
+  --ac-orange-300: #ffd591;
+  --ac-orange-400: #ffc069;
+  --ac-orange-500: #ffa940;
+  --ac-orange-600: #fa8c16;
+  --ac-orange-700: #d46b08;
+  --ac-orange-800: #ad4e00;
+  --ac-orange-900: #873800;
+  --ac-orange-1000: #612500;
+  --ac-calendula-gold-100: #fffbe6;
+  --ac-calendula-gold-200: #fff1b8;
+  --ac-calendula-gold-300: #ffe58f;
+  --ac-calendula-gold-400: #ffd666;
+  --ac-calendula-gold-500: #ffc53d;
+  --ac-calendula-gold-600: #faad14;
+  --ac-calendula-gold-700: #d48806;
+  --ac-calendula-gold-800: #ad6800;
+  --ac-calendula-gold-900: #874d00;
+  --ac-calendula-gold-1000: #613400;
+  --ac-yellow-100: #feffe6;
+  --ac-yellow-200: #ffffb8;
+  --ac-yellow-300: #fffb8f;
+  --ac-yellow-400: #fff566;
+  --ac-yellow-500: #ffec3d;
+  --ac-yellow-600: #fadb14;
+  --ac-yellow-700: #d4b106;
+  --ac-yellow-800: #ad8b00;
+  --ac-yellow-900: #876800;
+  --ac-yellow-1000: #614700;
+  --ac-lime-100: #fcffe6;
+  --ac-lime-200: #f4ffb8;
+  --ac-lime-300: #eaff8f;
+  --ac-lime-400: #d3f261;
+  --ac-lime-500: #bae637;
+  --ac-lime-600: #a0d911;
+  --ac-lime-700: #7cb305;
+  --ac-lime-800: #5b8c00;
+  --ac-lime-900: #3f6600;
+  --ac-lime-1000: #254000;
+  --ac-polar-green-100: #f3ffe8;
+  --ac-polar-green-200: #e2ffc7;
+  --ac-polar-green-300: #caff95;
+  --ac-polar-green-400: #b1fa63;
+  --ac-polar-green-500: #90de39;
+  --ac-polar-green-600: #6fbd2a;
+  --ac-polar-green-700: #519821;
+  --ac-polar-green-800: #37741d;
+  --ac-polar-green-900: #215215;
+  --ac-polar-green-1000: #0f320c;
+  --ac-cyan-100: #e6fffb;
+  --ac-cyan-200: #b5f5ec;
+  --ac-cyan-300: #87e8de;
+  --ac-cyan-400: #5cdbd3;
+  --ac-cyan-500: #36cfc9;
+  --ac-cyan-600: #13c2c2;
+  --ac-cyan-700: #08979c;
+  --ac-cyan-800: #006d75;
+  --ac-cyan-900: #00474f;
+  --ac-cyan-1000: #002329;
+  --ac-geek-blue-100: #f0f5ff;
+  --ac-geek-blue-200: #d6e4ff;
+  --ac-geek-blue-300: #adc6ff;
+  --ac-geek-blue-400: #85a5ff;
+  --ac-geek-blue-500: #597ef7;
+  --ac-geek-blue-600: #2f54eb;
+  --ac-geek-blue-700: #1d39c4;
+  --ac-geek-blue-800: #10239e;
+  --ac-geek-blue-900: #061178;
+  --ac-geek-blue-1000: #030852;
+  --ac-golden-purple-100: #f9f0ff;
+  --ac-golden-purple-200: #efdbff;
+  --ac-golden-purple-300: #d3adf7;
+  --ac-golden-purple-400: #b37feb;
+  --ac-golden-purple-500: #9254de;
+  --ac-golden-purple-600: #722ed1;
+  --ac-golden-purple-700: #531dab;
+  --ac-golden-purple-800: #391085;
+  --ac-golden-purple-900: #22075e;
+  --ac-golden-purple-1000: #120338;
+  --ac-magenta-100: #fff0f6;
+  --ac-magenta-200: #ffd6e7;
+  --ac-magenta-300: #ffadd2;
+  --ac-magenta-400: #ff85c0;
+  --ac-magenta-500: #f759ab;
+  --ac-magenta-600: #eb2f96;
+  --ac-magenta-700: #c41d7f;
+  --ac-magenta-800: #9e1068;
+  --ac-magenta-900: #780650;
+  --ac-magenta-1000: #520339;
+  --ac-neutral-0: #ffffff;
+  --ac-neutral-100: #e2e2e2;
+  --ac-neutral-200: #c6c6c6;
+  --ac-neutral-300: #aaaaaa;
+  --ac-neutral-400: #909090;
+  --ac-neutral-500: #767676;
+  --ac-neutral-600: #5d5d5d;
+  --ac-neutral-700: #454545;
+  --ac-neutral-800: #2f2f2f;
+  --ac-neutral-900: #1a1a1a;
+  --ac-neutral-100-a50: #f7f7f780;
+  --ac-neutral-900-a16: #1a1a1a29;
+  --ac-neutral-0-a80: #ffffffcc;
+  --ac-neutral-200-a80: #edededcc;
+
+  /* dimension */
+  --ac-root-0: 0px;
+  --ac-root-1: 1px;
+  --ac-root-2: 2px;
+  --ac-root-4: 4px;
+  --ac-root-6: 6px;
+  --ac-root-8: 8px;
+  --ac-root-10: 10px;
+  --ac-root-12: 12px;
+  --ac-root-14: 14px;
+  --ac-root-16: 16px;
+  --ac-root-20: 20px;
+  --ac-root-24: 24px;
+  --ac-root-28: 28px;
+  --ac-root-32: 32px;
+  --ac-root-36: 36px;
+  --ac-root-40: 40px;
+  --ac-root-48: 48px;
+  --ac-root-56: 56px;
+  --ac-root-64: 64px;
+  --ac-root-72: 72px;
+  --ac-root-80: 80px;
+  --ac-root-96: 96px;
+  --ac-gap-margin-2: var(--ac-root-2);
+  --ac-gap-margin-4: var(--ac-root-4);
+  --ac-gap-margin-6: var(--ac-root-6);
+  --ac-gap-margin-8: var(--ac-root-8);
+  --ac-gap-margin-12: var(--ac-root-12);
+  --ac-gap-margin-16: var(--ac-root-16);
+  --ac-gap-margin-20: var(--ac-root-20);
+  --ac-gap-margin-24: var(--ac-root-24);
+  --ac-gap-margin-32: var(--ac-root-32);
+  --ac-gap-margin-40: var(--ac-root-40);
+  --ac-gap-margin-48: var(--ac-root-48);
+  --ac-gap-margin-64: var(--ac-root-64);
+  --ac-corner-radius-4: var(--ac-root-4);
+  --ac-corner-radius-6: var(--ac-root-6);
+  --ac-corner-radius-8: var(--ac-root-8);
+  --ac-corner-radius-12: var(--ac-root-12);
+  --ac-corner-radius-16: var(--ac-root-16);
+  --ac-corner-radius-20: var(--ac-root-20);
+  --ac-corner-radius-24: var(--ac-root-24);
+  --ac-corner-radius-full: 999px;
+  --ac-border-1: var(--ac-root-1);
+  --ac-border-2: var(--ac-root-2);
+  --ac-opacity-3: 0.03;
+  --ac-opacity-8: 0.08;
+  --ac-opacity-12: 0.12;
+  --ac-opacity-16: 0.16;
+  --ac-opacity-24: 0.24;
+  --ac-opacity-32: 0.32;
+  --ac-opacity-48: 0.48;
+  --ac-opacity-64: 0.64;
+  --ac-opacity-72: 0.72;
+  --ac-layout-android-360-width: 360px;
+  --ac-layout-android-360-height: 800px;
+  --ac-layout-android-status-bar: 24px;
+  --ac-layout-android-header: 64px;
+  --ac-layout-android-navigation-bar: 80px;
+  --ac-layout-android-system-navigation: 24px;
+  --ac-layout-android-grid-margin: var(--ac-gap-margin-16);
+  --ac-layout-android-grid-gutter: var(--ac-gap-margin-16);
+
+  /* typography */
+  --ac-font-family-base: Archivo;
+  --ac-font-style-regular: Regular;
+  --ac-font-style-medium: Medium;
+  --ac-font-style-bold: Bold;
+  --ac-font-style-black-italic: Black Italic;
+  --ac-font-size-10: 10px;
+  --ac-font-size-12: 12px;
+  --ac-font-size-14: 14px;
+  --ac-font-size-16: 16px;
+  --ac-font-size-18: 18px;
+  --ac-font-size-20: 20px;
+  --ac-font-size-24: 24px;
+  --ac-font-size-32: 32px;
+  --ac-font-size-48: 48px;
+  --ac-font-size-56: 56px;
+  --ac-font-size-64: 64px;
+  --ac-line-height-14: 14px;
+  --ac-line-height-18: 18px;
+  --ac-line-height-20: 20px;
+  --ac-line-height-24: 24px;
+  --ac-line-height-26: 26px;
+  --ac-line-height-28: 28px;
+  --ac-line-height-32: 32px;
+  --ac-line-height-40: 40px;
+  --ac-line-height-56: 56px;
+  --ac-line-height-64: 64px;
+  --ac-line-height-72: 72px;
+
+  /* semantic */
+  --ac-surface-neutral-primary: var(--ac-neutral-900);
+  --ac-surface-neutral-second: var(--ac-neutral-800);
+  --ac-surface-neutral-tertiary: var(--ac-neutral-500);
+  --ac-surface-neutral-inverse: var(--ac-neutral-0);
+  --ac-surface-neutral-light-overlay: #ffffff14;
+  --ac-surface-neutral-dark-overlay: #1a1a1a3d;
+  --ac-surface-brand-primary: var(--ac-polar-green-400);
+  --ac-surface-brand-secondary: var(--ac-volcano-500);
+  --ac-surface-brand-subtle: var(--ac-brand-200);
+  --ac-surface-brand-overlay: #90de3933;
+  --ac-surface-brand-danger: var(--ac-red-600);
+  --ac-surface-state-success: var(--ac-polar-green-600);
+  --ac-surface-state-success-subtle: var(--ac-polar-green-100);
+  --ac-surface-state-warning: var(--ac-calendula-gold-600);
+  --ac-surface-state-warning-subtle: var(--ac-calendula-gold-100);
+  --ac-surface-state-error: var(--ac-red-600);
+  --ac-surface-state-error-subtle: var(--ac-red-100);
+  --ac-surface-state-info: var(--ac-brand-600);
+  --ac-surface-state-info-subtle: var(--ac-brand-100);
+  --ac-surface-overlay-scrim: #1a1a1a99;
+  --ac-surface-overlay-brand: #b1fa6329;
+  --ac-surface-overlay-danger: #f5222d29;
+  --ac-surface-overlay-success: #3dba8229;
+  --ac-surface-overlay-info: #597ef729;
+  --ac-text-icon-primary-primary: var(--ac-neutral-100);
+  --ac-text-icon-primary-secondary: var(--ac-neutral-200);
+  --ac-text-icon-primary-tertiary: var(--ac-neutral-400);
+  --ac-text-icon-primary-inverse: var(--ac-neutral-900);
+  --ac-text-icon-primary-strong: var(--ac-neutral-0);
+  --ac-text-icon-state-success: var(--ac-brand-500);
+  --ac-text-icon-state-warning: var(--ac-volcano-600);
+  --ac-text-icon-state-error: var(--ac-red-600);
+  --ac-text-icon-state-info: var(--ac-geek-blue-500);
+  --ac-text-icon-brand-primary: var(--ac-polar-green-400);
+  --ac-text-brand-primary: var(--ac-brand-700);
+  --ac-text-brand-secondary: var(--ac-gold-500);
+  --ac-icon-primary-primary: var(--ac-neutral-900);
+  --ac-icon-primary-secondary: var(--ac-neutral-700);
+  --ac-icon-primary-tertiary: var(--ac-neutral-500);
+  --ac-icon-primary-inverse: var(--ac-neutral-0);
+  --ac-icon-brand-primary: var(--ac-brand-500);
+  --ac-icon-brand-secondary: var(--ac-gold-500);
+  --ac-icon-state-info: var(--ac-brand-600);
+  --ac-icon-state-error: var(--ac-red-600);
+  --ac-icon-state-warning: var(--ac-calendula-gold-600);
+  --ac-icon-state-success: var(--ac-polar-green-600);
+  --ac-stroke-neutral-primary: var(--ac-neutral-800);
+  --ac-stroke-neutral-second: var(--ac-neutral-700);
+  --ac-stroke-neutral-inverse: var(--ac-neutral-0);
+  --ac-stroke-neutral-overlay-primary: #ffffff29;
+  --ac-stroke-neutral-overlay-secondary: var(--ac-neutral-200-a80);
+  --ac-stroke-brand-primary: var(--ac-brand-600);
+  --ac-stroke-brand-secondary: var(--ac-gold-500);
+  --ac-stroke-state-success: var(--ac-polar-green-600);
+  --ac-stroke-state-warning: var(--ac-calendula-gold-600);
+  --ac-stroke-state-error: var(--ac-red-600);
+  --ac-stroke-state-info: var(--ac-brand-600);
+}
+
+/* text-style, effect */
+.ac-heading-18-bold { font: 700 18px/26px Archivo; letter-spacing: 0px; }
+.ac-heading-18-medium { font: 500 18px/26px Archivo; letter-spacing: 0px; }
+.ac-heading-32-bold { font: 700 32px/40px Archivo; letter-spacing: 0px; }
+.ac-heading-32-medium { font: 500 32px/40px Archivo; letter-spacing: 0px; }
+.ac-heading-48-bold { font: 700 48px/56px Archivo; letter-spacing: 0px; }
+.ac-heading-48-medium { font: 500 48px/56px Archivo; letter-spacing: 0px; }
+.ac-heading-56-bold { font: 700 56px/64px Archivo; letter-spacing: 0px; }
+.ac-heading-56-medium { font: 500 56px/64px Archivo; letter-spacing: 0px; }
+.ac-heading-64-bold { font: 700 64px/72px Archivo; letter-spacing: 0px; }
+.ac-heading-64-medium { font: 500 64px/72px Archivo; letter-spacing: 0px; }
+.ac-body-10-regular { font: 400 10px/14px Archivo; letter-spacing: 0px; }
+.ac-body-10-medium { font: 500 10px/14px Archivo; letter-spacing: 0px; }
+.ac-body-10-bold { font: 700 10px/14px Archivo; letter-spacing: 0px; }
+.ac-body-12-regular { font: 400 12px/18px Archivo; letter-spacing: 0px; }
+.ac-body-12-medium { font: 500 12px/18px Archivo; letter-spacing: 0px; }
+.ac-body-12-bold { font: 700 12px/18px Archivo; letter-spacing: 0px; }
+.ac-body-14-regular { font: 400 14px/20px Archivo; letter-spacing: 0px; }
+.ac-body-14-medium { font: 500 14px/20px Archivo; letter-spacing: 0px; }
+.ac-body-14-bold { font: 700 14px/20px Archivo; letter-spacing: 0px; }
+.ac-body-16-regular { font: 400 16px/24px Archivo; letter-spacing: 0px; }
+.ac-body-16-medium { font: 500 16px/24px Archivo; letter-spacing: 0px; }
+.ac-body-16-bold { font: 700 16px/24px Archivo; letter-spacing: 0px; }
+.ac-body-24-regular { font: 400 24px/32px Archivo; letter-spacing: 0px; }
+.ac-body-24-medium { font: 500 24px/32px Archivo; letter-spacing: 0px; }
+.ac-body-24-bold { font: 700 24px/32px Archivo; letter-spacing: 0px; }
+.ac-button-14-bold-italic { font: italic 700 14px/20px Archivo; letter-spacing: 0px; }
+.ac-button-18-bold { font: italic 800 18px/26px Archivo; letter-spacing: 0px; }
+.ac-button-18-medium { font: 500 18px/26px Archivo; letter-spacing: 0px; }
+.ac-button-18-bold-italic { font: italic 700 18px/26px Archivo; letter-spacing: 0px; }
+.ac-button-20-bold { font: 700 20px/28px Archivo; letter-spacing: 0px; }
+.ac-token-18-black-italic { font: italic 900 18px/26px Archivo; letter-spacing: 0px; }
+.ac-token-12-black-italic { font: italic 900 12px/14px Archivo; letter-spacing: 0px; }
+.ac-token-10-black-italic { font: italic 900 10px/14px Archivo; letter-spacing: 0px; }
+.ac-effect-background-blur { backdrop-filter: blur(12px); }
+.ac-effect-intershadown-primary { box-shadow: inset 0px 0px 3.63px 0px #ffffffa6; }
+.ac-effect-intershadown-accent { box-shadow: inset 0px 0px 3.63px 0px #ffffffa6; backdrop-filter: blur(9.6px); }
+.ac-effect-dropdown-accent { box-shadow: inset 0px 0px 5px 0px #ffffffa6, 0px 0px 3.67px 0px #d7ffa73d; }
